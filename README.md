@@ -1,44 +1,49 @@
-# 🐾 Lily · Mídia Kit 2026
+# Lily · Mídia Kit
 
-Landing page de mídia kit da **Lily Raposinha**, uma cachorrinha caramelo com cara de raposinha, especialista em brincadeiras e aventuras.
+Landing page / mídia kit da **Lily Raposinha**, cachorrinha criadora de conteúdo UGC pet.
 
-📸 Instagram: [@daily.lilyraposinha](https://www.instagram.com/daily.lilyraposinha)
+Instagram: [@daily.lilyraposinha](https://www.instagram.com/daily.lilyraposinha)
 
-## Sobre o projeto
+## O que tem na página
 
-Página única (HTML + CSS) que apresenta a Lily para marcas e parceiros pet. Reúne:
+- Capa com a foto da Lily e o botão para o Instagram
+- Sobre, parceria (como funciona), conteúdo (unboxing, passeios, brincadeiras) e truques
+- "Combina com": tipos de marcas e produtos
+- "Lily por aí": galeria em movimento
+- Contato pelo Instagram
 
-- **Sobre a Lily**: quem ela é e como é a rotina dela
-- **Parceria**: como funciona o conteúdo UGC (briefing, produção e entrega)
-- **Conteúdo**: unboxings, brincadeiras, passeios e rotina
-- **Combina com**: brinquedos, eventos pet, roupinhas e bandanas, creche e hotel, caixas de assinatura
-- **Contato**: chamada para seguir o Instagram e falar com os tutores sobre parcerias
+## Estrutura
+
+```
+Lily.html         página completa (HTML, CSS, JavaScript e fotos em um único arquivo)
+README.md         este arquivo
+```
+
+As 14 fotos ficam dentro do próprio `Lily.html`, embutidas no código. Por isso o arquivo é grande (cerca de 1 MB).
+
+## Como publicar no GitHub Pages
+
+1. No repositório, abra **Settings → Pages**.
+2. Em **Build and deployment**, escolha **Deploy from a branch**.
+3. Selecione a branch `main` e a pasta `/ (root)`, e toque em **Save**.
+4. Em 1 a 3 minutos a página fica no ar. O endereço aparece no topo da tela de Pages. Acrescente `/Lily.html` ao final desse endereço para abrir a página.
+
+## Como editar
+
+- **Textos:** procure o texto desejado dentro do `Lily.html` e altere.
+- **Cores:** ficam no início do `<style>` do `Lily.html`.
+- **Contato:** o botão final e o da capa apontam para o Instagram da Lily.
+
+## Paleta
+
+| Cor | Uso |
+|---|---|
+| `#B149EA` violeta vibrante | capa, seção de conteúdo, botões |
+| `#341878` índigo profundo | faixa de números, seção final, rodapé |
+| `#52358E` roxo médio | destaques e molduras |
+| `#0A061D` azul-marinho escuro | textos |
+| `#F7F1FF` branco-lavanda | fundo das seções claras |
 
 ## Tecnologias
 
-- HTML5 e CSS3, sem frameworks nem etapa de build
-- Fontes do [Google Fonts](https://fonts.google.com/): Playfair Display, Caveat e Figtree
-
-## Como visualizar
-
-Abra o arquivo `index.html` diretamente no navegador. Não é preciso instalar nada.
-
-Para ver a página com as fontes, é necessário ter conexão com a internet.
-
-## Publicação
-
-O site pode ser publicado gratuitamente com o GitHub Pages:
-
-1. Vá em **Settings > Pages**
-2. Em *Source*, escolha a branch `main` e a pasta `/ (root)`
-3. Salve e aguarde alguns minutos
-
-O endereço ficará em `https://millarezende-svg.github.io/landing-page-lily/`.
-
-## Parcerias
-
-Para parcerias, chame os pais da Lily no Instagram: [@daily.lilyraposinha](https://www.instagram.com/daily.lilyraposinha).
-
----
-
-Feito com 💜 e muita brincadeira · 2026
+HTML, CSS e JavaScript simples, sem frameworks. Fontes do Google Fonts: Playfair Display, Caveat e Figtree. As animações respeitam a configuração de "reduzir movimento" do aparelho.
